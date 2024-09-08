@@ -5,8 +5,7 @@ Welcome to the cc17-3f-umizoomi wiki!
 # SDG: 
   ### 3 Good Health and Well-being
 # Target: 
-  ### 3.4 - By 2030, reduce by one third premature mortality from non-communicable diseases through prevention and treatment and promote mental health 
-  and well-being
+  ### 3.4 - By 2030, reduce by one third premature mortality from non-communicable diseases through prevention and treatment and promote mental health and well-being
 # Explanation:
    ### The SDG was chosen to respond to the annual health challenges faced by people worldwide. There is a pressing need to explore effective strategies 
    for addressing their health needs. The chosen SDG aims to evaluate the role of nutriment consumption in mitigating common chronic illnesses among the 
